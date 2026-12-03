@@ -964,4 +964,16 @@ public class SistemPenyewaanKamera {
             System.out.println("Gagal membaca file log: " + e.getMessage());
         }
     }
+    
+    public static void siapkanDataUntukGUI() {
+        if (!muatDataObjek()) {
+            if (daftarKamera.isEmpty()) {
+                tambahDataAwal();
+            }
+
+            if (daftarPelanggan.isEmpty()) {
+            tambahDataPelanggan();
+            }
+        }
+    }
 }

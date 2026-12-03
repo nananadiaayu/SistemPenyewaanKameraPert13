@@ -1,0 +1,5 @@
+Program pertama kali dijalankan. Data awal kamera dan pelanggan dibuat.
+Data kamera dan pelanggan berhasil disimpan ke data_rental.ser.
+Data kamera dan Pelanggan berhasil dimuat dari data_rental.ser.
+Data kamera dan Pelanggan berhasil dimuat dari data_rental.ser.
+Data kamera dan Pelanggan berhasil dimuat dari data_rental.ser.
